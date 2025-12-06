@@ -17,7 +17,7 @@ experimentelle Liniengeometrie (Bezierkurven, Segmente, Formen)
 
 Die Skripte sind modular und lassen sich beliebig kombinieren.
 
-1. Horizontale, diagonale und gebogene Linien
+## 1. Horizontale, diagonale und gebogene Linien
 Grundlegende Varianten
 
 Zufällige horizontale Linien
@@ -61,7 +61,7 @@ Generative Kunst:
 
 [KI - Kunst - Bildung. Wie komplexe algorithmische Systeme das ...](https://www.pedocs.de/volltexte/2023/26362/pdf/Ahlborn_2023_KI_Kunst_Bildung.pdf)
 
-2. Winkelbasierte Farbgebung der Linien
+## 2. Winkelbasierte Farbgebung der Linien
 
 Ein erweitertes Script berechnet den Winkel jeder Linie mittels atan2() und ordnet eine Farbe zu:
 
@@ -106,7 +106,7 @@ Mathematik Krümmunung:
 
 [Krümmungsverhalten einer Funktion](https://matheportal.com/wp-content/uploads/2015/10/krc3bcmmungsverhalten-einer-funktion.pdf)
 
-3. Formen nach Farbkategorien
+## 3. Formen nach Farbkategorien
 
 Ein weiteres Script generiert:
 
@@ -153,7 +153,7 @@ KI gestützte Bild-Komposition:
 
 [Leitfaden zur Erstellung und Nutzung von KI-Bildern im ...](https://cdn.martha-maria.de/fileadmin/user_upload/Diakoniewerk/PDF/Erstellung_und_Nutzung_von_KI-Bildern.1733326412.pdf)
 
-4. Farbgebung von Kurven nach lokaler Krümmung
+## 4. Farbgebung von Kurven nach lokaler Krümmung
 
 Das komplexeste Skript erzeugt Bezierkurven, zerlegt sie in viele kleine Segmente und berechnet für jedes Segment die lokale Tangentenrichtung.
 
@@ -200,7 +200,7 @@ Dynamik in der Kunst:
 
 [Von der Couch zum Tanz: Die Dynamik im Bild - ohne Worte ...](https://www.lptw.de/archiv/vortrag/2006/titze-doris-die-dynamik-im-bild-lindauer-psychotherapiewochen2006.pdf)
 
-5. Technische Hinweise
+## 5. Technische Hinweise
 
 Die Skripte funktionieren in Processing 3.x und 4.x.
 
@@ -221,7 +221,7 @@ Kontrollpunktstärke
 Segmentierung
 lassen sich beliebig anpassen, um komplexere oder subtilere visuelle Strukturen zu erzeugen.
 
-6. Mögliche Erweiterungen
+## 6. Mögliche Erweiterungen
 
 animierte Entstehung der Linien
 
