@@ -168,7 +168,37 @@ starke Krümmung → Blau
 Dies ergibt einen Farbverlauf entlang der Linie, der die innere Dynamik der Kurve sichtbar macht.
 Das Ergebnis erinnert an Strömungsdiagramme, Magnetfeldlinien oder topografische Gradienten.
 
+Einführung Bezierkurven:
 
+[Bézierkurven 1: Konstruktion eines (kubischen) Bézierkurvenstücks ...](https://www2.mathematik.hu-berlin.de/~filler/didagla/dateien/Bezierkurven_Anleitung.pdf)
+
+[11. Darstellung von Kurven und Flächen Bézier–Kurven.](https://www.math.uni-hamburg.de/home/oberle/approx-13/Skript/approx11.pdf)
+
+[Baoswan Dzung Wong: Bézierkurven: gezeichnet und gerechnet](https://dmk.vsmp.ch/MediaInterface/get/igzdstmcxxcdpjd/04021-3-dzung-bezierkurven.pdf?_ts=1544369030476)
+
+Einführung Tangentenrichtung:
+
+[Tangente und Normale von außen - Ernst Klett Verlag](https://www.klett.de/inhalt/media_fast_path/32/735310_Analysis_Tangente.pdf)
+
+[Tangente an eine Kurve - DK4EK - Wolfgang Kippels](https://dk4ek.de/lib/exe/fetch.php/tangente.pdf)
+
+[1. Tangentengleichung bestimmen Eine Tangente ist eine Gerade ...](https://www.schullv.de/resources/PDF/6193MQYMY09O7VHJJT.pdf)
+
+Farbe und Krümung in der Kunst:
+
+[Information zur Gestaltung mit Farbe - deutsches-farbenzentrum.de](https://www.deutsches-farbenzentrum.de/wp-content/themes/dfz/pdf/Farbe_und_Design_87_39-40.pdf)
+
+[FARBE als Gestaltungsmittel in der Bildenden Kunst - Michael Reuter](http://www.michael-reuter.de/viti/Heft.pdf)
+
+[MODELL EINER WERKBETRACHTUNG MALEREI](https://m-joachim.de/Schule/Daten/Modmal.pdf)
+
+Dynamik in der Kunst:
+
+[Die Dynamik als Stilmittel der bildenden Kunst - Juliana Do](http://www.julianado.com/uploads/5/4/5/6/54562371/do_ap_102_s_45_47.pdf)
+
+[Die Dynamisierung der Kunst im 20.Jahrhundert - Kugelbahn.ch](https://www.kugelbahn.ch/Dynami_d.pdf)
+
+[Von der Couch zum Tanz: Die Dynamik im Bild - ohne Worte ...](https://www.lptw.de/archiv/vortrag/2006/titze-doris-die-dynamik-im-bild-lindauer-psychotherapiewochen2006.pdf)
 
 5. Technische Hinweise
 
